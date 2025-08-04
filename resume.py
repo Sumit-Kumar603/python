@@ -1,0 +1,62 @@
+           # THIS FOR TAKING INPUT TO THE USER 
+print("❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-*-*-WELCOME TO MY RESUME WITH  PYTHON CODE 🤷‍♂️ -*-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️")
+
+name=input(" What is your name ? \n") 
+father=input(" What is your father's name ? \n")
+mother=input(" What is your mother's name ? \n")
+dob=input("Please input your date of birth : \n")
+gender=input(" please write your gender : \n")
+blood_group=input("Please mention your blood group (A, B, O,AB) :\n")
+village=input(" What is your village name ? \n")
+post=input(" where is your post office ? \n")
+police_station=input(" where is your police station? \n")
+district_name=input(" where is your district? \n")
+state=input(" what is your state name ? \n")
+pin_code=input(" How much your pin code ? \n")
+contact=input("Enter your contact number :\n")
+cast =input(" What is your cast ? \n")
+religion=input(" What is your religion? \n")
+nationality=input(" In which country do you live ? \n")
+marrital_status=input(" Enter your marrital status : \n")
+board =input(" Name of board : \n")
+exam_name=input(" Name of examination : \n")
+passing_year=input(" Year of passing \n")
+percentage =input(" Enter your percenbtage  \n")
+work_Experience=input(" enter your experience  \n")
+hobby=input("What is your hobby ?\n")
+language=input(" How many languages do you know ? \n")
+
+                     #here the output method
+
+print("   ❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-*-RESUME-*-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️         ")
+print("    Name            :"+ name)
+print("    Father's name   :"+ father)
+print("    Mother's name   :"+ mother)
+print("    Date of birth   :"+ dob)
+print("    Gender          :"+ gender)
+print("    Blood group     :"+ blood_group)
+print("    Vill.           :"+ village)
+print("    Post office     :"+ post)
+print("    Police station  :"+ police_station)
+print("    District        :"+ district_name)
+print("    State           :"+ state)
+print("    Pin code        :"+ pin_code)
+print("    Contact no.     :"+ contact)
+print("    Cast            :"+ cast)
+print("    Religion        :"+ religion)
+print("    Nationality     :"+ nationality)
+print("    Marrital status :"+ marrital_status)
+print("    Board name      :"+board)
+print("    Exam name       :"+ exam_name)
+print("    Passing year    :"+ passing_year)
+print("    Percentage      :"+ percentage )
+print("    work experience :"+ work_Experience)
+print("    Greate's hobby  :"+ hobby)
+print("    Language known  :"+language)
+print("     ❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️   THANK YOU   ❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️-❤️")
+
+
+
+
+
+
